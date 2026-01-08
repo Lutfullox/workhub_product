@@ -1,0 +1,609 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Koulen&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+.container {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 10px;
+}
+
+.header_back_img {
+  background-image: url(/images/header_back_img.svg);
+  background-repeat: no-repeat;
+  width: 1196px;
+  height: 530px;
+}
+
+.header_text {
+  font-family: "Poppins", sans-serif;
+  align-items: center;
+  display: flex;
+  margin-left: 100px;
+}
+
+.header_text h2 {
+  color: white;
+}
+
+.header_button1 {
+  border: none;
+  color: white;
+  background-color: #f5b754;
+  width: 100px;
+  padding: 10px;
+  border-radius: 7px;
+  margin-right: 15px;
+  cursor: pointer;
+  transition: 1s;
+}
+
+.header_button1:hover {
+  background-color: white;
+  color: black;
+}
+
+.header_button2 {
+  border: none;
+  color: white;
+  background-color: rgb(202, 195, 195);
+  border-radius: 7px;
+  width: 80px;
+  padding: 10px;
+  cursor: pointer;
+  transition: 1s;
+}
+
+.header_button2:hover {
+  background-color: white;
+  color: blue;
+}
+
+.header_title {
+  font-family: "Poppins", sans-serif;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  transition: 1s;
+}
+
+.header_title :hover {
+  border-bottom: 1px solid;
+}
+
+.header_block {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+.header_button {
+  margin-right: 20px;
+}
+
+.header_text2 {
+  font-family: "Poppins", sans-serif;
+  color: white;
+  margin-left: 30px;
+  margin-top: 80px;
+  font-size: 18px;
+}
+
+.reyslar_block {
+  margin-left: 285px;
+  background-color: white;
+  width: 630px;
+  height: 80px;
+  display: flex;
+  gap: 45px;
+  align-items: center;
+  justify-content: center;
+}
+
+.search_button {
+  background-color: black;
+  padding: 8px;
+  border-radius: 8px;
+  transition: 1s;
+}
+
+.search_button:hover {
+  background-color: rgb(6, 124, 250);
+  border: none;
+}
+
+.reyslar_p_text {
+  color: gray;
+  margin-top: 7px;
+}
+
+.workhub_section_1 {
+  padding-top: 40px;
+  margin-top: -62px;
+  width: 1196px;
+  height: 645px;
+  border-bottom: 4px solid gray;
+  background-image: url(/images/Rectangle\ 10.png);
+}
+
+.workhub_text {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  /* margin-top: 35px; */
+}
+
+.hot_deck {
+  background-image: url(/images/hot_deck_img.svg);
+  width: 389px;
+  height: 219px;
+}
+
+.shaxsiy_stol {
+  background-image: url(/images/shaxsiy_stol_img.svg);
+  width: 389px;
+  height: 219px;
+}
+
+.uchrashuv_xona {
+  background-image: url(/images/uchrashuv_xona.svg);
+  width: 389px;
+  height: 219px;
+  margin-top: 22px;
+}
+
+.event_xona {
+  background-image: url(/images/event_xona.svg);
+  width: 389px;
+  height: 219px;
+  margin-top: 22px;
+}
+
+.work_text {
+  font-family: "Inter", sans-serif;
+  color: white;
+  font-size: 32px;
+  padding: 23px;
+}
+
+.hot_shaxsiy_flex {
+  display: flex;
+  gap: 22px;
+}
+
+.uchrashuv_event_flex {
+  display: flex;
+  gap: 22px;
+}
+
+.workhub_images {
+  margin-left: 200px;
+  margin-top: 35px;
+}
+
+.button_karta {
+  color: white;
+  background-color: black;
+  width: 163px;
+  padding: 9px;
+  border-radius: 8px;
+  transition: 1s;
+}
+
+.button_karta:hover {
+  background-color: white;
+  color: red;
+  border: 1px solid red;
+  padding: 15px;
+}
+
+.karta_text {
+  margin-top: 85px;
+}
+
+.karta_text h1 {
+  font-family: "Poppins", sans-serif;
+}
+
+.karta_text p {
+  font-family: "Poppins", sans-serif;
+  margin-top: 25px;
+  margin-bottom: 48px;
+}
+
+.karta_block {
+  display: flex;
+  justify-content: space-between;
+}
+
+.karta_img {
+  margin-top: 84px;
+  margin-bottom: 30px;
+}
+
+.taklifar_img_flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.icon_text_centr p {
+  font-family: "Inter", sans-serif;
+}
+
+.tariflar_text {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  /* margin-top: 77px; */
+  margin-bottom: 66px;
+  font-size: 26 px;
+}
+
+.taklifar_icons {
+  display: flex;
+  justify-content: center;
+  gap: 33px;
+  margin-top: 30px;
+}
+
+.tariflar_block {
+  padding-top: 35px;
+  width: 1196px;
+  height: 608px;
+  border-top: 4px solid gray;
+  border-bottom: 4px solid gray;
+  background-image: url(/images/Rectangle\ 10.png);
+}
+
+.taklifar_img11 {
+  margin-left: 30px;
+}
+
+.taklifar_img22 {
+  margin-right: 30px;
+}
+
+.icon_border {
+  border: 1px solid solid;
+  border: none;
+  width: 60px;
+  padding: 13px;
+  background-color: white;
+  border-radius: 30px;
+}
+
+.xarid_block {
+  margin-top: 18px;
+}
+
+.xarid_text {
+  padding: 20px;
+  position: absolute;
+  margin-left: 250px;
+  background-color: white;
+  width: 705px;
+  /* height: 100px; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.xarid_text h3 {
+  margin-left: 129px;
+}
+
+.xaarid_icon {
+  margin-right: 18px;
+}
+
+.button_xarid {
+  border-radius: 10px;
+  width: 168px;
+  height: 50px;
+  border: none;
+  background: rgba(245, 183, 84, 0.62);
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 20px;
+  color: #fff;
+  margin-left: 90px;
+  transition: 1s;
+}
+
+.button_xarid:hover {
+  background-color: white;
+  color: blue;
+  border: 1px solid blue;
+}
+
+.yangi_nazar_block {
+  margin-top: -20px;
+  width: 1196px;
+  height: 847px;
+  background-image: url(/images/Rectangle\ 10.png);
+}
+
+.yangi_nazar_width {
+  margin-left: 130px;
+  margin-right: 130px;
+}
+
+.yangi_nazar_text {
+  font-family: "Inter", sans-serif;
+  text-align: center;
+  padding-top: 100px;
+}
+
+.text_p {
+  color: gray;
+}
+
+.yillar_text {
+  display: flex;
+  gap: 20px;
+}
+
+.yillar_border {
+  border: 1px solid black;
+  height: 32px;
+}
+
+.yillar_border_1 {
+  border: 1px solid black;
+  margin-top: 15px;
+  width: 280px;
+}
+
+.yillar_block_flex {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 76px;
+}
+
+.p_text {
+  font-family: "Inter", sans-serif;
+  margin-bottom: 36px;
+  margin-top: 40px;
+}
+
+.p_text1 {
+  font-family: "Inter", sans-serif;
+  margin-top: 14px;
+  margin-bottom: 20px;
+}
+
+.p_text3 {
+  font-family: "Inter", sans-serif;
+  margin-top: 19px;
+  margin-bottom: 32px;
+}
+
+.yangi_nazar_text1 h3 {
+  font-size: 21px;
+}
+
+.yangi_nazar_text1 {
+  margin-top: 30px;
+}
+
+.yangi_nazar_text_block {
+  display: flex;
+  justify-content: space-between;
+}
+
+.mijozlar_text {
+  font-family: "Inter" sans-serif;
+  text-align: center;
+  margin-top: 54px;
+}
+
+.workhub_span {
+  font-weight: 800;
+}
+
+.img_border {
+  border-radius: 50px;
+  width: 55px;
+  height: 55px;
+}
+
+.comment_img {
+  margin-top: 15px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.coment_text {
+  margin-top: 55px;
+  margin-left: 90px;
+  margin-right: 120px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.coment_border {
+  background-color: rgb(245, 245, 245);
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.savollar_block {
+  background-image: url(/images/Rectangle\ 10.png);
+  width: 1196px;
+  height: 1200px;
+  margin-top: 35px;
+  border-top: 4px solid gray;
+}
+
+.savolar_text {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  padding-top: 67px;
+}
+
+.savollar_border {
+  margin-top: 40px;
+  border: 1px solid;
+  border: none;
+  width: 743px;
+  height: 894px;
+  margin-left: 227px;
+  margin-right: 226px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.savollar_royxati {
+  color: rgb(11, 112, 253);
+  font-size: 24px;
+  margin-left: 49px;
+  margin-right: 49px;
+  font-family: "Inter", sans-serif;
+}
+
+.savollar_royxati_text {
+  margin-top: 45px;
+  margin-bottom: 45px;
+}
+
+.work_centr_block {
+  background-color: #f5b754;
+  width: 900px;
+  height: 236px;
+  margin-top: -135px;
+  margin-right: 148px;
+  margin-left: 148px;
+  display: flex;
+  position: absolute;
+}
+
+.store_app {
+  display: flex;
+  gap: 18px;
+  margin-left: 70px;
+}
+
+.workhub_central_text {
+  font-size: 18px;
+  font-family: "Inter", sans-serif;
+  margin-bottom: 30px;
+  padding-top: 60px;
+  margin-left: 70px;
+}
+
+.footer_telefon_img {
+  margin-left: 67px;
+  margin-top: -120px;
+}
+
+.footer_block {
+  background-color: black;
+  width: 1196px;
+  height: 726px;
+  margin-top: -20px;
+}
+
+.songi_yangiliklar {
+  color: white;
+  padding-top: 167px;
+  margin-left: 85px;
+  font-weight: 100;
+  font-family: "Koulen", sans-serif;
+}
+
+.footer_text {
+  margin-left: 85px;
+  margin-right: 111px;
+  display: flex;
+  gap: 100px;
+}
+.input_footer h3 {
+  color: white;
+}
+.input_footer {
+  display: flex;
+  margin-top: 245px;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer_parts ul {
+  font-size: 21px;
+  text-decoration: underline;
+  color: rgb(197, 196, 196);
+}
+.footer_parts h2 {
+  margin-bottom: 30px;
+}
+.footer_parts li:nth-child(2) {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.footer_parts li:nth-child(3) {
+  margin-bottom: 10px;
+}
+.input_footer img {
+  background-color: rgb(216, 148, 21);
+  padding: 6px;
+  border-radius: 5px;
+  transition: 1s;
+}
+.input_footer img:hover {
+  background-color: rgb(0, 157, 255);
+}
+
+.input_footer input {
+  border: none;
+  outline: none;
+  background-color: black;
+  border-bottom: 1px solid gray;
+  width: 190px;
+  color: white;
+}
+
+.footer_parts {
+  color: white;
+  justify-content: space-between;
+  margin-right: 60px;
+  margin-left: 160px;
+  margin-top: 116px;
+  display: flex;
+}
+.footer_img {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.footer_border {
+  border: 1px solid gray;
+  width: 1045px;
+  margin-left: 88px;
+  margin-top: 35px;
+}
+.footer_songi {
+  color: rgb(204, 202, 202);
+  text-align: center;
+  margin-top: 28px;
+  font-size: 10px;
+}
